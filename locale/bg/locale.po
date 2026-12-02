@@ -297,6 +297,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Отказани (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Отказани"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Средно дни (OJS)"
 

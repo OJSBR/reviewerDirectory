@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Prispevki v recenziji",
   "column.ojsCompleted": "Zaključene (OJS)",
   "column.ojsDeclined": "Zavrnjene (OJS)",
+  "column.declined": "Zavrnjene",
   "column.ojsAverageDays": "Povprečno število dni (OJS)",
   "filter.interest.description": "Recenzenti z interesom, ki vsebuje to besedilo.",
   "filter.orcid.any": "Kateri koli",

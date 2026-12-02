@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Contributi in revisione",
   "column.ojsCompleted": "Completate (OJS)",
   "column.ojsDeclined": "Rifiutate (OJS)",
+  "column.declined": "Rifiutate",
   "column.ojsAverageDays": "Giorni medi (OJS)",
   "filter.interest.description": "Revisori con un interesse che contiene questo testo.",
   "filter.orcid.any": "Qualsiasi",

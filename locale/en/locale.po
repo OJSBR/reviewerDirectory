@@ -226,6 +226,9 @@ msgstr "Completed (OJS)"
 msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Declined (OJS)"
 
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Declined"
+
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Average days (OJS)"
 

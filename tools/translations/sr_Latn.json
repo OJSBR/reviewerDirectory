@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Prilozi na recenziji",
   "column.ojsCompleted": "Završene (OJS)",
   "column.ojsDeclined": "Odbijene (OJS)",
+  "column.declined": "Odbijene",
   "column.ojsAverageDays": "Prosečno dana (OJS)",
   "filter.interest.description": "Recenzenti sa interesovanjem koje sadrži ovaj tekst.",
   "filter.orcid.any": "Bilo koji",

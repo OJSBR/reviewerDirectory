@@ -297,6 +297,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Απορριφθείσες (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Απορριφθείσες"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Μέσος όρος ημερών (OJS)"
 

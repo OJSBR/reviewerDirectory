@@ -48,6 +48,7 @@
   "column.activeSubmissions": "طلبات النشر قيد التحكيم",
   "column.ojsCompleted": "منجزة (OJS)",
   "column.ojsDeclined": "مرفوضة (OJS)",
+  "column.declined": "مرفوضة",
   "column.ojsAverageDays": "متوسط الأيام (OJS)",
   "filter.interest.description": "المحكّمون الذين لديهم اهتمام يحتوي على هذا النص.",
   "filter.orcid.any": "الكل",

@@ -65,6 +65,7 @@ NEW = [
  ('column.activeSubmissions', 'Submissions in review', 'Submissões em avaliação', 'Envíos en revisión', 'Submissões em revisão'),
  ('column.ojsCompleted', 'Completed (OJS)', 'Concluídas (OJS)', 'Completadas (OJS)', 'Concluídas (OJS)'),
  ('column.ojsDeclined', 'Declined (OJS)', 'Recusadas (OJS)', 'Rechazadas (OJS)', 'Recusadas (OJS)'),
+ ('column.declined', 'Declined', 'Recusadas', 'Rechazadas', 'Recusadas'),
  ('column.ojsAverageDays', 'Average days (OJS)', 'Média de dias (OJS)', 'Promedio de días (OJS)', 'Média de dias (OJS)'),
  ('filter.interest.description', 'Reviewers with an interest that contains this text.', 'Avaliadores com algum interesse que contenha este texto.', 'Revisores con algún interés que contenga este texto.', 'Revisores com algum interesse que contenha este texto.'),
  ('filter.orcid.any', 'Any', 'Qualquer', 'Cualquiera', 'Qualquer'),

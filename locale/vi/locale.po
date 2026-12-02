@@ -297,6 +297,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Từ chối (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Từ chối"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Số ngày trung bình (OJS)"
 

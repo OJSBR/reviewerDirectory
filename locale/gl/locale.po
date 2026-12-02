@@ -274,6 +274,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Rexeitadas (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Rexeitadas"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Media de días (OJS)"
 

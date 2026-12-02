@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Zgłoszenia w recenzji",
   "column.ojsCompleted": "Ukończone (OJS)",
   "column.ojsDeclined": "Odrzucone (OJS)",
+  "column.declined": "Odrzucone",
   "column.ojsAverageDays": "Średnia liczba dni (OJS)",
   "filter.interest.description": "Recenzenci z zainteresowaniem zawierającym ten tekst.",
   "filter.orcid.any": "Dowolny",

@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Ebaluazioan dauden bidalketak",
   "column.ojsCompleted": "Osatuak (OJS)",
   "column.ojsDeclined": "Baztertuak (OJS)",
+  "column.declined": "Baztertuak",
   "column.ojsAverageDays": "Batez besteko egunak (OJS)",
   "filter.interest.description": "Testu hau duen interesen bat duten ebaluatzaileak.",
   "filter.orcid.any": "Edozein",

@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Arvioitavana olevat käsikirjoitukset",
   "column.ojsCompleted": "Valmistuneet (OJS)",
   "column.ojsDeclined": "Hylätyt (OJS)",
+  "column.declined": "Hylätyt",
   "column.ojsAverageDays": "Päiviä keskimäärin (OJS)",
   "filter.interest.description": "Arvioijat, joiden kiinnostuksissa esiintyy tämä teksti.",
   "filter.orcid.any": "Mikä tahansa",

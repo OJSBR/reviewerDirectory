@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Trameses en revisió",
   "column.ojsCompleted": "Completades (OJS)",
   "column.ojsDeclined": "Rebutjades (OJS)",
+  "column.declined": "Rebutjades",
   "column.ojsAverageDays": "Mitjana de dies (OJS)",
   "filter.interest.description": "Revisors amb algun interès que contingui aquest text.",
   "filter.orcid.any": "Qualsevol",

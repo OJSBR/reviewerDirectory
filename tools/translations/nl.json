@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Inzendingen in beoordeling",
   "column.ojsCompleted": "Voltooid (OJS)",
   "column.ojsDeclined": "Afgewezen (OJS)",
+  "column.declined": "Afgewezen",
   "column.ojsAverageDays": "Gemiddeld aantal dagen (OJS)",
   "filter.interest.description": "Beoordelaars met een interesse die deze tekst bevat.",
   "filter.orcid.any": "Alle",

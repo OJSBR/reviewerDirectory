@@ -297,6 +297,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "مرفوضة (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "مرفوضة"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "متوسط الأيام (OJS)"
 

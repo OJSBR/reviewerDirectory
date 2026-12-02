@@ -297,6 +297,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Rədd edilmiş (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Rədd edilmiş"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Orta gün (OJS)"
 

@@ -226,6 +226,9 @@ msgstr "Concluídas (OJS)"
 msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Recusadas (OJS)"
 
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Recusadas"
+
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Média de dias (OJS)"
 

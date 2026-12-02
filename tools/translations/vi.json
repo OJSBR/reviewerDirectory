@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Bài nộp đang phản biện",
   "column.ojsCompleted": "Hoàn tất (OJS)",
   "column.ojsDeclined": "Từ chối (OJS)",
+  "column.declined": "Từ chối",
   "column.ojsAverageDays": "Số ngày trung bình (OJS)",
   "filter.interest.description": "Người phản biện có lĩnh vực quan tâm chứa đoạn văn bản này.",
   "filter.orcid.any": "Bất kỳ",

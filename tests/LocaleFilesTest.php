@@ -138,6 +138,18 @@ class LocaleFilesTest extends PKPTestCase
         return false;
     }
 
+    public function testEveryExportColumnHasALabel(): void
+    {
+        // The labels of the export are built from the column ids, out of reach of the test above.
+        $keys = array_keys($this->files()[self::MASTER]->entries);
+        foreach (array_diff(\APP\plugins\generic\reviewerDirectory\ReviewerDirectoryHandler::EXPORT_COLUMNS, \APP\plugins\generic\reviewerDirectory\ReviewerDirectoryHandler::CORE_LABELLED_COLUMNS) as $id) {
+            $this->assertTrue(
+                in_array('plugins.generic.reviewerDirectory.column.' . $id, $keys, true) || in_array('plugins.generic.reviewerDirectory.' . $id, $keys, true),
+                "The export column {$id} has no label."
+            );
+        }
+    }
+
     public function testNoTranslationIsEmpty(): void
     {
         foreach ($this->files() as $locale => $file) {

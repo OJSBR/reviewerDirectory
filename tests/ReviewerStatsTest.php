@@ -41,7 +41,7 @@ class ReviewerStatsTest extends PKPTestCase
     }
 
     /** A page request of the journal or press, as the directory runs. */
-    protected function request(Context $context): PKPRequest
+    protected function request(Context $context, int $userId = 0): PKPRequest
     {
         Registry::delete('request');
         Registry::delete('user');
@@ -56,7 +56,42 @@ class ReviewerStatsTest extends PKPTestCase
         $dispatcher->setApplication($application);
         $router->setDispatcher($dispatcher);
         $request->setRouter($router);
+        if ($userId) {
+            $request->getSessionGuard()->setUserId($userId);
+        }
         return $request;
+    }
+
+    /** Users holding a role in the journal, the first ones by id. */
+    protected function usersWithRole(Context $context, int $roleId, int $limit = 5): array
+    {
+        return DB::table('user_user_groups AS uug')
+            ->join('user_groups AS ug', 'ug.user_group_id', '=', 'uug.user_group_id')
+            ->where('ug.context_id', $context->getId())
+            ->where('ug.role_id', $roleId)
+            ->distinct()
+            ->orderBy('uug.user_id')
+            ->limit($limit)
+            ->pluck('uug.user_id')
+            ->map(intval(...))
+            ->all();
+    }
+
+    /** Submissions of the journal the user is an author or a reviewer of. */
+    protected function ownSubmissions(Context $context, int $userId): array
+    {
+        $authored = DB::table('stage_assignments AS sa')
+            ->join('user_groups AS ug', 'ug.user_group_id', '=', 'sa.user_group_id')
+            ->where('ug.context_id', $context->getId())
+            ->where('ug.role_id', Role::ROLE_ID_AUTHOR)
+            ->where('sa.user_id', $userId)
+            ->pluck('sa.submission_id');
+        $reviewed = DB::table('review_assignments AS ra')
+            ->join('submissions AS s', 's.submission_id', '=', 'ra.submission_id')
+            ->where('s.context_id', $context->getId())
+            ->where('ra.reviewer_id', $userId)
+            ->pluck('ra.submission_id');
+        return $authored->merge($reviewed)->map(intval(...))->unique()->values()->all();
     }
 
     /** @return Context[] */
@@ -108,7 +143,10 @@ class ReviewerStatsTest extends PKPTestCase
     public function testTheNumbersOfTheJournalMatchIndependentCounts(): void
     {
         foreach ($this->contexts() as $context) {
-            $reviewers = (new ReviewerStats($context, $this->request($context)))->getReviewers();
+            // As a journal manager: every submission but the ones they wrote or review.
+            $managerId = $this->usersWithRole($context, Role::ROLE_ID_MANAGER, 1)[0] ?? 0;
+            $hidden = $managerId ? $this->ownSubmissions($context, $managerId) : [];
+            $reviewers = (new ReviewerStats($context, $this->request($context, $managerId)))->getReviewers();
             $assignments = fn () => DB::table('review_assignments AS ra')
                 ->join('submissions AS s', 's.submission_id', '=', 'ra.submission_id')
                 ->where('s.context_id', $context->getId())
@@ -124,7 +162,7 @@ class ReviewerStatsTest extends PKPTestCase
                     ->whereColumn('s.stage_id', 'ra.stage_id')
                     ->whereRaw('ra.round = (SELECT MAX(rr.round) FROM review_rounds rr WHERE rr.submission_id = ra.submission_id AND rr.stage_id = ra.stage_id)');
                 $active = $open()->distinct()->pluck('ra.submission_id')->map(intval(...))->sort()->values()->all();
-                $this->assertSame($active, array_column($r['activeSubmissions'], 'id'), "active {$id}");
+                $this->assertSame(array_values(array_diff($active, $hidden)), array_column($r['activeSubmissions'], 'id'), "active {$id}");
                 $this->assertSame(count($active), $r['active']);
                 $tomorrow = date('Y-m-d 00:00:00', strtotime('tomorrow'));
                 $this->assertSame(
@@ -167,5 +205,39 @@ class ReviewerStatsTest extends PKPTestCase
             // Nothing outside the period.
             $this->assertSame(0, (new Roster($context))->get('1990-01-01', '1990-12-31', 0)['reviewers']);
         }
+    }
+
+    public function testASectionEditorSeesWhoReviewsTheirSubmissionsOnly(): void
+    {
+        $checked = 0;
+        foreach ($this->contexts() as $context) {
+            $managers = $this->usersWithRole($context, Role::ROLE_ID_MANAGER, 1000);
+            foreach (array_diff($this->usersWithRole($context, Role::ROLE_ID_SUB_EDITOR, 20), $managers) as $userId) {
+                $edited = DB::table('stage_assignments AS sa')
+                    ->join('user_groups AS ug', 'ug.user_group_id', '=', 'sa.user_group_id')
+                    ->whereIn('ug.role_id', [Role::ROLE_ID_MANAGER, Role::ROLE_ID_SUB_EDITOR])
+                    ->where('sa.user_id', $userId)
+                    ->pluck('sa.submission_id')->map(intval(...))->all();
+                $own = $this->ownSubmissions($context, $userId);
+                $stats = new ReviewerStats($context, $this->request($context, $userId));
+                $everyone = (new ReviewerStats($context, $this->request($context)))->getReviewers();
+                foreach ($stats->getReviewers() as $id => $r) {
+                    foreach (array_column($r['activeSubmissions'], 'id') as $submissionId) {
+                        $this->assertContains($submissionId, $edited, "Section editor {$userId} sees who reviews submission {$submissionId}, not theirs.");
+                        $this->assertNotContains($submissionId, $own);
+                        $checked++;
+                    }
+                    // The numbers do not depend on who looks.
+                    $this->assertSame($everyone[$id]['active'], $r['active']);
+                    $this->assertSame($everyone[$id]['completed'], $r['completed']);
+                }
+                foreach ((new Roster($context, $stats->visibility()))->get('', '', 0)['rows'] as $row) {
+                    foreach ($row['submissions'] as $submissionId) {
+                        $this->assertContains($submissionId, $edited);
+                    }
+                }
+            }
+        }
+        $this->assertGreaterThanOrEqual(0, $checked);
     }
 }

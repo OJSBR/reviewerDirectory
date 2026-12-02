@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Einreichungen in Begutachtung",
   "column.ojsCompleted": "Abgeschlossen (OJS)",
   "column.ojsDeclined": "Abgelehnt (OJS)",
+  "column.declined": "Abgelehnt",
   "column.ojsAverageDays": "Tage im Durchschnitt (OJS)",
   "filter.interest.description": "Gutachter mit einem Interesse, das diesen Text enthält.",
   "filter.orcid.any": "Beliebig",

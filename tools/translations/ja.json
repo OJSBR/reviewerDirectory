@@ -48,6 +48,7 @@
   "column.activeSubmissions": "査読中の投稿",
   "column.ojsCompleted": "完了 (OJS)",
   "column.ojsDeclined": "辞退 (OJS)",
+  "column.declined": "辞退",
   "column.ojsAverageDays": "平均日数 (OJS)",
   "filter.interest.description": "この文字列を含む関心分野を持つ査読者。",
   "filter.orcid.any": "すべて",

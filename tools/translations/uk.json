@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Подання на рецензуванні",
   "column.ojsCompleted": "Завершені (OJS)",
   "column.ojsDeclined": "Відхилені (OJS)",
+  "column.declined": "Відхилені",
   "column.ojsAverageDays": "Днів у середньому (OJS)",
   "filter.interest.description": "Рецензенти, серед інтересів яких є такий, що містить цей текст.",
   "filter.orcid.any": "Будь-який",

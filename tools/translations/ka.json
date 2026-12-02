@@ -48,6 +48,7 @@
   "column.activeSubmissions": "რეცენზირებაზე მყოფი შენატანები",
   "column.ojsCompleted": "დასრულებული (OJS)",
   "column.ojsDeclined": "უარყოფილი (OJS)",
+  "column.declined": "უარყოფილი",
   "column.ojsAverageDays": "საშუალო დღეები (OJS)",
   "filter.interest.description": "რეცენზენტები, რომელთა რომელიმე ინტერესი შეიცავს ამ ტექსტს.",
   "filter.orcid.any": "ნებისმიერი",

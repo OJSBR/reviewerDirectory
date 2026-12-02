@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Dəyərləndirmədə olan məqalələr",
   "column.ojsCompleted": "Tamamlanmış (OJS)",
   "column.ojsDeclined": "Rədd edilmiş (OJS)",
+  "column.declined": "Rədd edilmiş",
   "column.ojsAverageDays": "Orta gün (OJS)",
   "filter.interest.description": "Maraqlarından biri bu mətni ehtiva edən rəyçilər.",
   "filter.orcid.any": "İstənilən",

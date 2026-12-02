@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Υποβολές υπό αξιολόγηση",
   "column.ojsCompleted": "Ολοκληρωμένες (OJS)",
   "column.ojsDeclined": "Απορριφθείσες (OJS)",
+  "column.declined": "Απορριφθείσες",
   "column.ojsAverageDays": "Μέσος όρος ημερών (OJS)",
   "filter.interest.description": "Αξιολογητές με θεματική ενδιαφέροντος που περιέχει αυτό το κείμενο.",
   "filter.orcid.any": "Οποιοδήποτε",

@@ -49,10 +49,20 @@ class ReviewerStats
     /** @var ?array<int,array> */
     protected ?array $reviewers = null;
 
+    protected ?SubmissionVisibility $visibility = null;
+
     public function __construct(
         protected Context $context,
         protected PKPRequest $request
     ) {
+    }
+
+    /**
+     * Which submissions the current user may see paired with their reviewers.
+     */
+    public function visibility(): SubmissionVisibility
+    {
+        return $this->visibility ??= new SubmissionVisibility($this->context, (int) $this->request->getUser()?->getId());
     }
 
     /**
@@ -94,6 +104,8 @@ class ReviewerStats
             $completed = (int) ($stats['completed'] ?? 0);
             $responded = (int) ($stats['accepted'] ?? 0) + (int) ($stats['declined'] ?? 0);
             $activeSubmissions = $active[$id] ?? [];
+            // Who reviews which submission only where the core shows it to this user.
+            $visibleSubmissions = array_values(array_filter($activeSubmissions, fn (array $submission) => $this->visibility()->canSee($submission['id'])));
             $country = (string) $user->getCountry();
 
             $reviewer = [
@@ -118,7 +130,7 @@ class ReviewerStats
                 // This journal or press only.
                 'requests' => (int) ($stats['requests'] ?? 0),
                 'active' => count($activeSubmissions),
-                'activeSubmissions' => $activeSubmissions,
+                'activeSubmissions' => $visibleSubmissions,
                 'overdue' => $overdue[$id] ?? 0,
                 'completed' => $completed,
                 'declined' => (int) ($stats['declined'] ?? 0),

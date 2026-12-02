@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Материали в рецензиране",
   "column.ojsCompleted": "Завършени (OJS)",
   "column.ojsDeclined": "Отказани (OJS)",
+  "column.declined": "Отказани",
   "column.ojsAverageDays": "Средно дни (OJS)",
   "filter.interest.description": "Рецензенти с интерес, който съдържа този текст.",
   "filter.orcid.any": "Без значение",

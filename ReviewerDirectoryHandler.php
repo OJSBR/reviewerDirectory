@@ -19,6 +19,7 @@ use APP\handler\Handler;
 use APP\plugins\generic\reviewerDirectory\classes\DirectoryFilters;
 use APP\plugins\generic\reviewerDirectory\classes\ReviewerStats;
 use APP\plugins\generic\reviewerDirectory\classes\Roster;
+use APP\plugins\generic\reviewerDirectory\classes\SubmissionVisibility;
 use APP\plugins\generic\reviewerDirectory\classes\SpreadsheetWriter;
 use APP\template\TemplateManager;
 use PKP\components\forms\FieldOptions;
@@ -40,6 +41,14 @@ class ReviewerDirectoryHandler extends Handler
 
     /** Countries shown as options before the field becomes too long to be useful. */
     public const COUNTRIES_MAX = 40;
+
+    /** Columns of the directory export, in order. */
+    public const EXPORT_COLUMNS = ['name', 'email', 'username', 'affiliation', 'country', 'orcid', 'interests', 'situation',
+        'active', 'activeSubmissions', 'overdue', 'requests', 'completed', 'recent', 'declined', 'acceptance', 'onTime',
+        'averageDays', 'lastCompleted', 'ojsCompleted', 'ojsDeclined', 'ojsAverageDays', 'rating', 'lastAssigned'];
+
+    /** Columns labelled with a key of the core. */
+    public const CORE_LABELLED_COLUMNS = ['name', 'affiliation', 'country', 'orcid', 'email', 'username', 'interests'];
 
     public function __construct(protected ReviewerDirectoryPlugin $plugin)
     {
@@ -149,10 +158,7 @@ class ReviewerDirectoryHandler extends Handler
 
         $writer = $this->openWriter($request, 'filePrefix');
         $writer->row([$this->describe($request, $filters)]);
-        $columns = ['name', 'email', 'username', 'affiliation', 'country', 'orcid', 'interests', 'situation',
-            'active', 'activeSubmissions', 'overdue', 'requests', 'completed', 'recent', 'declined', 'acceptance', 'onTime',
-            'averageDays', 'lastCompleted', 'ojsCompleted', 'ojsDeclined', 'ojsAverageDays', 'rating', 'lastAssigned'];
-        $writer->row(array_map(fn ($id) => $this->getColumnLabel($id), $columns), true);
+        $writer->row(array_map(fn ($id) => $this->getColumnLabel($id), self::EXPORT_COLUMNS), true);
         foreach ($listed as $r) {
             $writer->row([
                 $r['name'], $r['email'], $r['username'], $r['affiliation'], $r['countryName'], $r['orcidId'],
@@ -176,7 +182,7 @@ class ReviewerDirectoryHandler extends Handler
     public function roster($args, $request): JSONMessage
     {
         [$dateFrom, $dateTo, $issueId] = $this->getRosterFilters($request);
-        $roster = (new Roster($request->getContext()))->get($dateFrom, $dateTo, $issueId);
+        $roster = (new Roster($request->getContext(), new SubmissionVisibility($request->getContext(), (int) $request->getUser()->getId())))->get($dateFrom, $dateTo, $issueId);
         $roster['generatedAt'] = $this->formatDateTime($request, time());
         return new JSONMessage(true, $roster);
     }
@@ -190,7 +196,7 @@ class ReviewerDirectoryHandler extends Handler
     public function rosterExport($args, $request)
     {
         [$dateFrom, $dateTo, $issueId] = $this->getRosterFilters($request);
-        $roster = (new Roster($request->getContext()))->get($dateFrom, $dateTo, $issueId);
+        $roster = (new Roster($request->getContext(), new SubmissionVisibility($request->getContext(), (int) $request->getUser()->getId())))->get($dateFrom, $dateTo, $issueId);
         $t = fn (string $key, array $params = []) => __('plugins.generic.reviewerDirectory.' . $key, $params);
 
         $writer = $this->openWriter($request, 'rosterFilePrefix');
@@ -240,7 +246,7 @@ class ReviewerDirectoryHandler extends Handler
         $format = $request->getUserVar('format') === SpreadsheetWriter::FORMAT_XLSX && SpreadsheetWriter::canWriteXlsx()
             ? SpreadsheetWriter::FORMAT_XLSX
             : SpreadsheetWriter::FORMAT_CSV;
-        $writer = new SpreadsheetWriter($format);
+        $writer = new SpreadsheetWriter($format, __('plugins.generic.reviewerDirectory.displayName'));
         $writer->open($this->fileName($request, $prefixKey));
         return $writer;
     }

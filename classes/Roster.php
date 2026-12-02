@@ -21,7 +21,7 @@ use PKP\context\Context;
 
 class Roster
 {
-    public function __construct(protected Context $context)
+    public function __construct(protected Context $context, protected ?SubmissionVisibility $visibility = null)
     {
     }
 
@@ -100,7 +100,10 @@ class Roster
                 'orcidId' => preg_replace('#^https?://(sandbox\.)?orcid\.org/#', '', $orcid),
                 'email' => (string) $user->getEmail(),
                 'count' => $data['count'],
-                'submissions' => $data['submissions'],
+                // Who reviewed which submission only where the core shows it to this user.
+                'submissions' => $this->visibility
+                    ? array_values(array_filter($data['submissions'], fn (int $submissionId) => $this->visibility->canSee($submissionId)))
+                    : $data['submissions'],
                 'firstDate' => $data['firstDate'],
                 'lastDate' => $data['lastDate'],
             ];

@@ -2,10 +2,10 @@
 
 [![OJS](https://img.shields.io/badge/OJS-3.5-brightgreen)](https://pkp.sfu.ca/ojs/)
 [![OMP](https://img.shields.io/badge/OMP-3.5-brightgreen)](https://pkp.sfu.ca/omp/)
-[![Version](https://img.shields.io/badge/version-5.0.1.1-blue)](version.xml)
+[![Version](https://img.shields.io/badge/version-5.0.1.2-blue)](version.xml)
 [![License](https://img.shields.io/badge/license-GPL--3.0-lightgrey)](LICENSE)
 
-**⬇️ Install package:** [OJS / OMP 3.5](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.1/reviewerDirectory-5.0.1.1.tar.gz) — or browse all [Releases](../../releases).
+**⬇️ Install package:** [OJS / OMP 3.5](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.2/reviewerDirectory-5.0.1.2.tar.gz) — or browse all [Releases](../../releases).
 
 > **Built on the work of others.** The reviewer statistics are the ones OJS and OMP show when an
 > editor chooses a reviewer — the reviewer selection panel of the
@@ -26,17 +26,22 @@ with profile, indices, a summary of their situation, filters and an export — p
 
 | Application | Branch | Plugin release |
 |-------------|--------|----------------|
-| OJS 3.5.x and OMP 3.5.x | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 5.0.1.1 |
+| OJS 3.5.0.2+ and OMP 3.5.0.2+ | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 5.0.1.2 |
 
 The first number of the version names the application line (5 = 3.5). The same package serves
-OJS and OMP; the roster filter by issue is shown only in OJS (a press has no issues).
+OJS and OMP; the roster filter by issue is shown only in OJS (a press has no issues). It needs
+3.5.0.2 or later, where the core loads the interests of many users at once (`preloadInterests()`).
 
 ## What the editor gets
 
 ![The directory: the reviewer pool, the indices, the situations and the table of reviewers](docs/directory-en.png)
 <sub>Fictitious data, on the test installation of OJSBR.</sub>
 
-**Reviewer Directory** in the side menu, for **managers, section editors and administrators**:
+**Reviewer Directory** in the side menu, for **managers, section editors and administrators**.
+Which submission a reviewer is reviewing, or has reviewed, is shown only where the dashboard shows
+it (since 5.0.1.2): a journal manager or an administrator sees every submission, a section editor
+the submissions they are assigned to, and nobody the submissions they are an author or a reviewer
+of. The numbers of each reviewer are the same for everyone.
 
 - **The reviewer pool** — tiles with the number of reviewers in each group: all, *available now*
   (no review in progress), *reviewing now*, *with overdue reviews*, *reviewed in the last 12 months*,
@@ -173,17 +178,22 @@ período ou edição, pronta para publicar como agradecimento.
 
 | Aplicação | Branch | Release do plugin |
 |-----------|--------|-------------------|
-| OJS 3.5.x e OMP 3.5.x | `stable-3_5_0` *(padrão)* | 5.0.1.1 |
+| OJS 3.5.0.2+ e OMP 3.5.0.2+ | `stable-3_5_0` *(padrão)* | 5.0.1.2 |
 
 O primeiro número da versão indica a linha da aplicação (5 = 3.5). O mesmo pacote atende OJS e OMP;
-o filtro da nominata por edição aparece só no OJS (editora não tem edições).
+o filtro da nominata por edição aparece só no OJS (editora não tem edições). Exige a 3.5.0.2 ou
+posterior, que carrega os interesses de muitos usuários de uma vez (`preloadInterests()`).
 
 ### O que o editor ganha
 
 ![O diretório: quadro de avaliadores, índices, situações e a tabela](docs/directory-pt_BR.png)
 <sub>Dados fictícios, na instalação de teste da OJSBR.</sub>
 
-**Diretório de Avaliadores** no menu lateral, para **gestores, editores de seção e administradores**:
+**Diretório de Avaliadores** no menu lateral, para **gestores, editores de seção e administradores**.
+Qual submissão um avaliador está avaliando, ou avaliou, só aparece onde o painel mostra (desde a
+5.0.1.2): o gestor da revista ou o administrador vê todas as submissões, o editor de seção as
+submissões em que está designado, e ninguém as submissões de que é autor ou avaliador. Os números
+de cada avaliador são os mesmos para todos.
 
 - **O quadro de avaliadores** — quadros com quantos avaliadores há em cada grupo: todos, *livres
   agora* (sem avaliação em andamento), *avaliando agora*, *com avaliação atrasada*, *avaliaram nos

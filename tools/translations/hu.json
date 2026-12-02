@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Lektorálás alatt álló beküldések",
   "column.ojsCompleted": "Befejezett (OJS)",
   "column.ojsDeclined": "Elutasított (OJS)",
+  "column.declined": "Elutasított",
   "column.ojsAverageDays": "Átlagos napok (OJS)",
   "filter.interest.description": "Lektorok, akiknek valamelyik érdeklődési köre tartalmazza ezt a szöveget.",
   "filter.orcid.any": "Bármelyik",

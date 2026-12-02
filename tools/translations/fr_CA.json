@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Soumissions en évaluation",
   "column.ojsCompleted": "Terminées (OJS)",
   "column.ojsDeclined": "Refusées (OJS)",
+  "column.declined": "Refusées",
   "column.ojsAverageDays": "Jours en moyenne (OJS)",
   "filter.interest.description": "Évaluateurs ayant un intérêt qui contient ce texte.",
   "filter.orcid.any": "Indifférent",

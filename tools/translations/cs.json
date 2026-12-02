@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Příspěvky v recenzi",
   "column.ojsCompleted": "Dokončené (OJS)",
   "column.ojsDeclined": "Odmítnuté (OJS)",
+  "column.declined": "Odmítnuté",
   "column.ojsAverageDays": "Průměr dní (OJS)",
   "filter.interest.description": "Recenzenti se zájmem, který obsahuje tento text.",
   "filter.orcid.any": "Libovolné",

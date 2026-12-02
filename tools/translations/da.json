@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Indsendelser under bedømmelse",
   "column.ojsCompleted": "Afsluttede (OJS)",
   "column.ojsDeclined": "Afslåede (OJS)",
+  "column.declined": "Afslåede",
   "column.ojsAverageDays": "Dage i gennemsnit (OJS)",
   "filter.interest.description": "Bedømmere med en interesse, der indeholder denne tekst.",
   "filter.orcid.any": "Alle",

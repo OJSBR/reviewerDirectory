@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Envíos en revisión",
   "column.ojsCompleted": "Completadas (OJS)",
   "column.ojsDeclined": "Rexeitadas (OJS)",
+  "column.declined": "Rexeitadas",
   "column.ojsAverageDays": "Media de días (OJS)",
   "filter.interest.description": "Persoas revisoras con algún interese que conteña este texto.",
   "filter.orcid.any": "Calquera",

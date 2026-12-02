@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Bidrag under granskning",
   "column.ojsCompleted": "Slutförda (OJS)",
   "column.ojsDeclined": "Avböjda (OJS)",
+  "column.declined": "Avböjda",
   "column.ojsAverageDays": "Dagar i snitt (OJS)",
   "filter.interest.description": "Granskare med ett intresse som innehåller den här texten.",
   "filter.orcid.any": "Alla",

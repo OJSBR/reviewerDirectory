@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Penyerahan dalam penilaian",
   "column.ojsCompleted": "Siap (OJS)",
   "column.ojsDeclined": "Ditolak (OJS)",
+  "column.declined": "Ditolak",
   "column.ojsAverageDays": "Purata hari (OJS)",
   "filter.interest.description": "Penilai dengan minat yang mengandungi teks ini.",
   "filter.orcid.any": "Mana-mana",

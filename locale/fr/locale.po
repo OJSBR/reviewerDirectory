@@ -276,6 +276,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Refusées (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Refusées"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Jours en moyenne (OJS)"
 

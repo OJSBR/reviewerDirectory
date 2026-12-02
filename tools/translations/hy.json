@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Գրախոսվող ներկայացումներ",
   "column.ojsCompleted": "Ավարտված (OJS)",
   "column.ojsDeclined": "Մերժված (OJS)",
+  "column.declined": "Մերժված",
   "column.ojsAverageDays": "Միջին օրեր (OJS)",
   "filter.interest.description": "Գրախոսողներ, որոնց հետաքրքրություններից որևէ մեկը պարունակում է այս տեքստը։",
   "filter.orcid.any": "Ցանկացած",

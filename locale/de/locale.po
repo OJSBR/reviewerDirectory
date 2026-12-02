@@ -276,6 +276,10 @@ msgid "plugins.generic.reviewerDirectory.column.ojsDeclined"
 msgstr "Abgelehnt (OJS)"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.declined"
+msgstr "Abgelehnt"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.ojsAverageDays"
 msgstr "Tage im Durchschnitt (OJS)"
 

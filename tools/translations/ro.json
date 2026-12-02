@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Manuscrise în recenzare",
   "column.ojsCompleted": "Finalizate (OJS)",
   "column.ojsDeclined": "Refuzate (OJS)",
+  "column.declined": "Refuzate",
   "column.ojsAverageDays": "Număr mediu de zile (OJS)",
   "filter.interest.description": "Recenzenți cu un interes care conține acest text.",
   "filter.orcid.any": "Oricare",

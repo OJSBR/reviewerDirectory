@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Поднесоци на рецензија",
   "column.ojsCompleted": "Завршени (OJS)",
   "column.ojsDeclined": "Одбиени (OJS)",
+  "column.declined": "Одбиени",
   "column.ojsAverageDays": "Просечно денови (OJS)",
   "filter.interest.description": "Рецензенти со интерес што го содржи овој текст.",
   "filter.orcid.any": "Било кој",

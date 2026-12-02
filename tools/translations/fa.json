@@ -48,6 +48,7 @@
   "column.activeSubmissions": "ارسال‌های در حال داوری",
   "column.ojsCompleted": "تکمیل‌شده (OJS)",
   "column.ojsDeclined": "ردشده (OJS)",
+  "column.declined": "ردشده",
   "column.ojsAverageDays": "میانگین روزها (OJS)",
   "filter.interest.description": "داورانی که یکی از حوزه‌های علاقه‌شان این متن را دارد.",
   "filter.orcid.any": "همه",

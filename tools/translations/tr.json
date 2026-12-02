@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Değerlendirmedeki gönderiler",
   "column.ojsCompleted": "Tamamlanan (OJS)",
   "column.ojsDeclined": "Reddedilen (OJS)",
+  "column.declined": "Reddedilen",
   "column.ojsAverageDays": "Ortalama gün (OJS)",
   "filter.interest.description": "İlgi alanlarından biri bu metni içeren hakemler.",
   "filter.orcid.any": "Tümü",

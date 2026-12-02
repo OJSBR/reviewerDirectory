@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Innleveringer til vurdering",
   "column.ojsCompleted": "Fullført (OJS)",
   "column.ojsDeclined": "Avslått (OJS)",
+  "column.declined": "Avslått",
   "column.ojsAverageDays": "Gjennomsnittlig antall dager (OJS)",
   "filter.interest.description": "Fagfeller med en interesse som inneholder denne teksten.",
   "filter.orcid.any": "Alle",

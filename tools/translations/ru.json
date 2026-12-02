@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Материалы на рецензировании",
   "column.ojsCompleted": "Завершено (OJS)",
   "column.ojsDeclined": "Отклонено (OJS)",
+  "column.declined": "Отклонено",
   "column.ojsAverageDays": "Среднее число дней (OJS)",
   "filter.interest.description": "Рецензенты с интересом, содержащим этот текст.",
   "filter.orcid.any": "Любой",

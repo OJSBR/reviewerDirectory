@@ -48,6 +48,7 @@
   "column.activeSubmissions": "Naskah dalam review",
   "column.ojsCompleted": "Selesai (OJS)",
   "column.ojsDeclined": "Ditolak (OJS)",
+  "column.declined": "Ditolak",
   "column.ojsAverageDays": "Rata-rata hari (OJS)",
   "filter.interest.description": "Reviewer dengan minat yang mengandung teks ini.",
   "filter.orcid.any": "Apa saja",

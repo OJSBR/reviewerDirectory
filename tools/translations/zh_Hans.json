@@ -48,6 +48,7 @@
   "column.activeSubmissions": "审稿中的投稿",
   "column.ojsCompleted": "已完成（OJS）",
   "column.ojsDeclined": "已谢绝（OJS）",
+  "column.declined": "已谢绝",
   "column.ojsAverageDays": "平均天数（OJS）",
   "filter.interest.description": "研究兴趣中包含此文本的审稿人。",
   "filter.orcid.any": "不限",
