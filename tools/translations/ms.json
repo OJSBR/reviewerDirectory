@@ -23,6 +23,7 @@
   "group.never.description": "Belum ada penilaian yang siap untuk jurnal.",
   "group.withoutOrcid": "Tanpa ORCID",
   "group.withoutOrcid.description": "Tiada iD ORCID dalam profil.",
+  "column.lattes": "Lattes",
   "column.situation": "Situasi",
   "column.active": "Sedang berjalan",
   "column.active.description": "Penilaian yang sedang berjalan untuk jurnal (diminta dan belum disiapkan, ditolak atau dibatalkan), berserta penyerahannya.",

@@ -23,6 +23,7 @@
   "group.never.description": "Nessuna revisione completata per la rivista finora.",
   "group.withoutOrcid": "Senza ORCID",
   "group.withoutOrcid.description": "Nessun ORCID iD nel profilo.",
+  "column.lattes": "Lattes",
   "column.situation": "Situazione",
   "column.active": "In corso",
   "column.active.description": "Revisioni in corso per la rivista (richieste e non ancora completate, rifiutate o annullate), con i relativi contributi.",

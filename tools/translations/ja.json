@@ -23,6 +23,7 @@
   "group.never.description": "この雑誌で完了した査読はまだありません。",
   "group.withoutOrcid": "ORCIDなし",
   "group.withoutOrcid.description": "プロフィールに ORCID iD がありません。",
+  "column.lattes": "Lattes",
   "column.situation": "状況",
   "column.active": "進行中",
   "column.active.description": "この雑誌で進行中の査読（依頼済みで、完了・辞退・取消のいずれにもなっていないもの）と、その投稿。",

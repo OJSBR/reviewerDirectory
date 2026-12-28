@@ -176,6 +176,10 @@ msgid "plugins.generic.reviewerDirectory.group.withoutOrcid.description"
 msgstr "Keine ORCID-iD im Profil."
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.lattes"
+msgstr "Lattes"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.situation"
 msgstr "Situation"
 

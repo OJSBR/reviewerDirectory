@@ -40,6 +40,7 @@ NEW = [
  ('group.never.description', 'No review completed for the journal yet.', 'Nenhuma avaliação concluída para a revista até agora.', 'Ninguna revisión completada para la revista hasta ahora.', 'Nenhuma revisão concluída para a revista até agora.'),
  ('group.withoutOrcid', 'Without ORCID', 'Sem ORCID', 'Sin ORCID', 'Sem ORCID'),
  ('group.withoutOrcid.description', 'No ORCID iD in the profile.', 'Sem ORCID iD no perfil.', 'Sin ORCID iD en el perfil.', 'Sem ORCID iD no perfil.'),
+ ('column.lattes', 'Lattes', 'Lattes', 'Lattes', 'Lattes'),
  ('column.situation', 'Situation', 'Situação', 'Situación', 'Situação'),
  ('column.active', 'In progress', 'Em andamento', 'En curso', 'Em curso'),
  ('column.active.description', 'Reviews in progress for the journal (requested and not yet completed, declined or cancelled), with their submissions.', 'Avaliações em andamento na revista (solicitadas e ainda não concluídas, recusadas ou canceladas), com as submissões.', 'Revisiones en curso en la revista (solicitadas y aún no completadas, rechazadas ni canceladas), con sus envíos.', 'Revisões em curso na revista (pedidas e ainda não concluídas, recusadas ou canceladas), com as submissões.'),

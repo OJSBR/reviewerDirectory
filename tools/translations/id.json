@@ -23,6 +23,7 @@
   "group.never.description": "Belum ada review yang diselesaikan untuk jurnal.",
   "group.withoutOrcid": "Tanpa ORCID",
   "group.withoutOrcid.description": "Tidak ada iD ORCID di profil.",
+  "column.lattes": "Lattes",
   "column.situation": "Situasi",
   "column.active": "Berjalan",
   "column.active.description": "Review yang sedang berjalan di jurnal (diminta dan belum diselesaikan, ditolak, atau dibatalkan), beserta naskahnya.",

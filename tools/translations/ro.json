@@ -23,6 +23,7 @@
   "group.never.description": "Încă nicio recenzie finalizată pentru revistă.",
   "group.withoutOrcid": "Fără ORCID",
   "group.withoutOrcid.description": "Fără ID ORCID în profil.",
+  "column.lattes": "Lattes",
   "column.situation": "Situație",
   "column.active": "În curs",
   "column.active.description": "Recenzii în curs pentru revistă (solicitate și încă nefinalizate, nerefuzate și neanulate), cu manuscrisele lor.",

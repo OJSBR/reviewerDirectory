@@ -23,6 +23,7 @@
   "group.never.description": "尚未为本刊完成任何审稿。",
   "group.withoutOrcid": "无 ORCID",
   "group.withoutOrcid.description": "个人资料中没有 ORCID iD。",
+  "column.lattes": "Lattes",
   "column.situation": "状态",
   "column.active": "进行中",
   "column.active.description": "在本刊进行中的审稿（已发出邀请，尚未完成、谢绝或取消），以及对应的投稿。",

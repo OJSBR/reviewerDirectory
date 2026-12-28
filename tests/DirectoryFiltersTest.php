@@ -27,7 +27,7 @@ class DirectoryFiltersTest extends PKPTestCase
     {
         $reviewer = array_merge([
             'id' => $id, 'name' => 'Reviewer ' . $id, 'email' => "r{$id}@example.org", 'username' => "r{$id}",
-            'affiliation' => '', 'country' => '', 'countryName' => '', 'orcid' => '', 'orcidId' => '', 'orcidVerified' => false,
+            'affiliation' => '', 'country' => '', 'countryName' => '', 'orcid' => '', 'orcidId' => '', 'orcidVerified' => false, 'lattes' => '', 'lattesId' => '',
             'interests' => [], 'active' => 0, 'activeSubmissions' => [], 'overdue' => 0, 'completed' => 0, 'recent' => 0,
             'requests' => 0, 'acceptance' => null, 'onTime' => null, 'averageDays' => null, 'rating' => null,
             'lastAssigned' => '', 'lastCompleted' => '', 'monthsIdle' => null, 'ojsCompleted' => 0,

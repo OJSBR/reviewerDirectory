@@ -23,6 +23,7 @@
   "group.never.description": "Ingen slutförd granskning för tidskriften ännu.",
   "group.withoutOrcid": "Utan ORCID",
   "group.withoutOrcid.description": "Inget ORCID iD i profilen.",
+  "column.lattes": "Lattes",
   "column.situation": "Status",
   "column.active": "Pågående",
   "column.active.description": "Pågående granskningar för tidskriften (begärda och ännu inte slutförda, avböjda eller avbrutna), med tillhörande bidrag.",

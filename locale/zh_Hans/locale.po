@@ -197,6 +197,10 @@ msgid "plugins.generic.reviewerDirectory.group.withoutOrcid.description"
 msgstr "个人资料中没有 ORCID iD。"
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.lattes"
+msgstr "Lattes"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.situation"
 msgstr "状态"
 

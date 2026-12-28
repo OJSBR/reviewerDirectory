@@ -23,6 +23,7 @@
   "group.never.description": "تاکنون هیچ داوری‌ای برای نشریه تکمیل نکرده‌اند.",
   "group.withoutOrcid": "بدون ORCID",
   "group.withoutOrcid.description": "در نمایه ORCID iD ثبت نشده است.",
+  "column.lattes": "Lattes",
   "column.situation": "وضعیت",
   "column.active": "در جریان",
   "column.active.description": "داوری‌های در جریان در نشریه (درخواست‌شده و هنوز تکمیل، رد یا لغو نشده)، همراه با ارسال‌های مربوط.",

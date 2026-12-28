@@ -23,6 +23,7 @@
   "group.never.description": "لم يُنجَز أي تحكيم للمجلة حتى الآن.",
   "group.withoutOrcid": "بدون ORCID",
   "group.withoutOrcid.description": "لا يوجد ORCID iD في الملف الشخصي.",
+  "column.lattes": "Lattes",
   "column.situation": "الحالة",
   "column.active": "جارية",
   "column.active.description": "التحكيمات الجارية للمجلة (المطلوبة التي لم تُنجَز أو تُرفض أو تُلغَ بعد)، مع طلبات النشر الخاصة بها.",

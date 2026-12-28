@@ -17,6 +17,7 @@ namespace APP\plugins\generic\reviewerDirectory;
 
 use APP\handler\Handler;
 use APP\plugins\generic\reviewerDirectory\classes\DirectoryFilters;
+use APP\plugins\generic\reviewerDirectory\classes\Lattes;
 use APP\plugins\generic\reviewerDirectory\classes\ReviewerStats;
 use APP\plugins\generic\reviewerDirectory\classes\Roster;
 use APP\plugins\generic\reviewerDirectory\classes\SubmissionVisibility;
@@ -43,7 +44,7 @@ class ReviewerDirectoryHandler extends Handler
     public const COUNTRIES_MAX = 40;
 
     /** Columns of the directory export, in order. */
-    public const EXPORT_COLUMNS = ['name', 'email', 'username', 'affiliation', 'country', 'orcid', 'interests', 'situation',
+    public const EXPORT_COLUMNS = ['name', 'email', 'username', 'affiliation', 'country', 'orcid', 'lattes', 'interests', 'situation',
         'active', 'activeSubmissions', 'overdue', 'requests', 'completed', 'recent', 'declined', 'acceptance', 'onTime',
         'averageDays', 'lastCompleted', 'ojsCompleted', 'ojsDeclined', 'ojsAverageDays', 'rating', 'lastAssigned'];
 
@@ -153,15 +154,19 @@ class ReviewerDirectoryHandler extends Handler
     {
         $stats = new ReviewerStats($request->getContext(), $request);
         $filters = DirectoryFilters::fromQuery($request->getQueryArray());
-        $listed = $filters->sort($filters->apply($stats->getReviewers()));
+        $reviewers = $stats->getReviewers();
+        $listed = $filters->sort($filters->apply($reviewers));
+        $hasLattes = Lattes::isUsedBy($reviewers);
+        $columns = $hasLattes ? self::EXPORT_COLUMNS : array_diff(self::EXPORT_COLUMNS, ['lattes']);
         $t = fn (string $key) => __('plugins.generic.reviewerDirectory.' . $key);
 
         $writer = $this->openWriter($request, 'filePrefix');
         $writer->row([$this->describe($request, $filters)]);
-        $writer->row(array_map(fn ($id) => $this->getColumnLabel($id), self::EXPORT_COLUMNS), true);
+        $writer->row(array_map(fn ($id) => $this->getColumnLabel($id), array_values($columns)), true);
         foreach ($listed as $r) {
             $writer->row([
                 $r['name'], $r['email'], $r['username'], $r['affiliation'], $r['countryName'], $r['orcidId'],
+                ...($hasLattes ? [$r['lattes']] : []),
                 implode('; ', $r['interests']), $t('situation.' . $r['situation']),
                 $r['active'], implode(', ', array_map(fn ($s) => '#' . $s['id'], $r['activeSubmissions'])), $r['overdue'],
                 $r['requests'], $r['completed'], $r['recent'], $r['declined'], $r['acceptance'], $r['onTime'],
@@ -208,12 +213,16 @@ class ReviewerDirectoryHandler extends Handler
             'filters' => $period,
         ])]);
         $writer->row([
-            __('user.name'), __('user.affiliation'), __('common.country'), __('user.orcid'), __('user.email'),
+            __('user.name'), __('user.affiliation'), __('common.country'), __('user.orcid'),
+            ...($roster['hasLattes'] ? [$this->getColumnLabel('lattes')] : []),
+            __('user.email'),
             $t('reviewsInScope'), $t('submissions'), $t('firstDate'), $t('lastDate'),
         ], true);
         foreach ($roster['rows'] as $r) {
             $writer->row([
-                $r['name'], $r['affiliation'], $r['countryName'], $r['orcidId'], $r['email'], $r['count'],
+                $r['name'], $r['affiliation'], $r['countryName'], $r['orcidId'],
+                ...($roster['hasLattes'] ? [$r['lattes']] : []),
+                $r['email'], $r['count'],
                 implode(', ', array_map(fn ($id) => '#' . $id, $r['submissions'])), $r['firstDate'], $r['lastDate'],
             ]);
         }
@@ -316,6 +325,9 @@ class ReviewerDirectoryHandler extends Handler
 
         $columns = [];
         foreach (self::COLUMNS as $id => $column) {
+            if ($id === 'lattes' && !Lattes::isUsedBy($stats->getReviewers())) {
+                continue;
+            }
             $columns[] = ['id' => $id, 'label' => $this->getColumnLabel($id), 'description' => $this->getColumnDescription($id)] + $column;
         }
 
@@ -474,6 +486,7 @@ class ReviewerDirectoryHandler extends Handler
         'affiliation' => ['sort' => null, 'visible' => true],
         'country' => ['sort' => null, 'visible' => false],
         'orcid' => ['sort' => null, 'visible' => false],
+        'lattes' => ['sort' => null, 'visible' => false],
         'email' => ['sort' => null, 'visible' => false],
         'username' => ['sort' => null, 'visible' => false],
         'interests' => ['sort' => null, 'visible' => true],
@@ -569,6 +582,7 @@ class ReviewerDirectoryHandler extends Handler
             'affiliation' => __('user.affiliation'),
             'country' => __('common.country'),
             'orcid' => __('user.orcid'),
+            'lattes' => __('plugins.generic.reviewerDirectory.column.lattes'),
             'email' => __('user.email'),
         ];
         return $strings;

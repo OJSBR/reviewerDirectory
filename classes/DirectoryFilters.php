@@ -144,7 +144,7 @@ class DirectoryFilters
             if ($terms) {
                 $haystack = mb_strtolower(implode(' ', [
                     $reviewer['name'], $reviewer['email'], $reviewer['username'], $reviewer['affiliation'],
-                    $reviewer['countryName'], $reviewer['orcidId'], implode(' ', $reviewer['interests']),
+                    $reviewer['countryName'], $reviewer['orcidId'], $reviewer['lattesId'], implode(' ', $reviewer['interests']),
                     implode(' ', array_map(fn ($submission) => '#' . $submission['id'] . ' ' . $submission['id'], $reviewer['activeSubmissions'])),
                 ]));
                 foreach ($terms as $term) {

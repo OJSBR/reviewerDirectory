@@ -23,6 +23,7 @@
   "group.never.description": "Za revijo še ni zaključene recenzije.",
   "group.withoutOrcid": "Brez ORCID",
   "group.withoutOrcid.description": "V profilu ni ORCID ID.",
+  "column.lattes": "Lattes",
   "column.situation": "Stanje",
   "column.active": "V teku",
   "column.active.description": "Recenzije v teku za revijo (zaprošene in še ne zaključene, zavrnjene ali preklicane), z njihovimi prispevki.",

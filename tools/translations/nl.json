@@ -23,6 +23,7 @@
   "group.never.description": "Nog geen voltooide beoordeling voor het tijdschrift.",
   "group.withoutOrcid": "Zonder ORCID",
   "group.withoutOrcid.description": "Geen ORCID iD in het profiel.",
+  "column.lattes": "Lattes",
   "column.situation": "Situatie",
   "column.active": "Lopend",
   "column.active.description": "Lopende beoordelingen voor het tijdschrift (aangevraagd en nog niet voltooid, afgewezen of geannuleerd), met de bijbehorende inzendingen.",

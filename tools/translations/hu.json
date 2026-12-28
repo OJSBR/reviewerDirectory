@@ -23,6 +23,7 @@
   "group.never.description": "Eddig nincs befejezett lektorálás a folyóiratnak.",
   "group.withoutOrcid": "ORCID nélkül",
   "group.withoutOrcid.description": "Nincs ORCID azonosító a profilban.",
+  "column.lattes": "Lattes",
   "column.situation": "Helyzet",
   "column.active": "Folyamatban",
   "column.active.description": "Folyamatban lévő lektorálások a folyóiratnál (felkért, de még nem befejezett, elutasított vagy visszavont), a beküldésekkel együtt.",

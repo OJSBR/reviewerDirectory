@@ -23,6 +23,7 @@
   "group.never.description": "Aucune évaluation terminée pour la revue à ce jour.",
   "group.withoutOrcid": "Sans ORCID",
   "group.withoutOrcid.description": "Aucun identifiant ORCID dans le profil.",
+  "column.lattes": "Lattes",
   "column.situation": "Situation",
   "column.active": "En cours",
   "column.active.description": "Évaluations en cours pour la revue (demandées et pas encore terminées, refusées ni annulées), avec leurs soumissions.",

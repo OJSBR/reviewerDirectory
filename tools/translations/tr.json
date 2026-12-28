@@ -23,6 +23,7 @@
   "group.never.description": "Dergi için henüz tamamlanmış değerlendirmesi yok.",
   "group.withoutOrcid": "ORCID'siz",
   "group.withoutOrcid.description": "Profilde ORCID iD yok.",
+  "column.lattes": "Lattes",
   "column.situation": "Durum",
   "column.active": "Devam eden",
   "column.active.description": "Dergide devam eden değerlendirmeler (istenmiş ve henüz tamamlanmamış, reddedilmemiş ya da iptal edilmemiş), gönderileriyle birlikte.",

@@ -2,10 +2,10 @@
 
 [![OJS](https://img.shields.io/badge/OJS-3.5-brightgreen)](https://pkp.sfu.ca/ojs/)
 [![OMP](https://img.shields.io/badge/OMP-3.5-brightgreen)](https://pkp.sfu.ca/omp/)
-[![Version](https://img.shields.io/badge/version-5.0.1.2-blue)](version.xml)
+[![Version](https://img.shields.io/badge/version-5.1.0.0-blue)](version.xml)
 [![License](https://img.shields.io/badge/license-GPL--3.0-lightgrey)](LICENSE)
 
-**⬇️ Install package:** [OJS / OMP 3.5](https://github.com/OJSBR/reviewerDirectory/releases/download/5.0.1.2/reviewerDirectory-5.0.1.2.tar.gz) — or browse all [Releases](../../releases).
+**⬇️ Install package:** [OJS / OMP 3.5](https://github.com/OJSBR/reviewerDirectory/releases/download/5.1.0.0/reviewerDirectory-5.1.0.0.tar.gz) — or browse all [Releases](../../releases).
 
 > **Built on the work of others.** The reviewer statistics are the ones OJS and OMP show when an
 > editor chooses a reviewer — the reviewer selection panel of the
@@ -26,7 +26,7 @@ with profile, indices, a summary of their situation, filters and an export — p
 
 | Application | Branch | Plugin release |
 |-------------|--------|----------------|
-| OJS 3.5.0.2+ and OMP 3.5.0.2+ | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 5.0.1.2 |
+| OJS 3.5.0.2+ and OMP 3.5.0.2+ | [`stable-3_5_0`](../../tree/stable-3_5_0) *(default)* | 5.1.0.0 |
 
 The first number of the version names the application line (5 = 3.5). The same package serves
 OJS and OMP; the roster filter by issue is shown only in OJS (a press has no issues). It needs
@@ -58,7 +58,7 @@ of. The numbers of each reviewer are the same for everyone.
   name, e-mail, username, affiliation, country, interest, ORCID or submission number (`#123`).
   Everything lives in the address of the page, so a filtered directory can be shared as a link.
 - **Table** — 50 per page, sortable, with the columns each editor chooses (remembered in the
-  browser): name and e-mail, affiliation, country, ORCID (verified mark), username, interests,
+  browser): name and e-mail, affiliation, country, ORCID (verified mark), Lattes CV, username, interests,
   situation, reviews in progress with links to their submissions, overdue, completed, last 12
   months, requests, acceptance and on-time bars, average days, last completion (highlighted after
   24 months), the numbers OJS shows when choosing a reviewer, rating and last assignment. Personal
@@ -69,6 +69,9 @@ of. The numbers of each reviewer are the same for everyone.
 - **Roster (nominata)** — a period of review completion and, in OJS, an issue: tiles with reviewers,
   reviews, submissions and countries; the table; the export; and **the list ready to publish**, one
   reviewer per line in alphabetical order with affiliation and country, copied with one click.
+- **Lattes CV** (since 5.1.0.0) — a column in the table, the roster and both exports, read from the
+  homepage URL of each profile (`lattes.cnpq.br` or the CNPq search address; any other address is
+  left out). It is only there when some reviewer has one.
 
 ![The roster: period and issue, totals and the reviewers who completed reviews](docs/roster-en.png)
 
@@ -177,7 +180,7 @@ período ou edição, pronta para publicar como agradecimento.
 
 | Aplicação | Branch | Release do plugin |
 |-----------|--------|-------------------|
-| OJS 3.5.0.2+ e OMP 3.5.0.2+ | `stable-3_5_0` *(padrão)* | 5.0.1.2 |
+| OJS 3.5.0.2+ e OMP 3.5.0.2+ | `stable-3_5_0` *(padrão)* | 5.1.0.0 |
 
 O primeiro número da versão indica a linha da aplicação (5 = 3.5). O mesmo pacote atende OJS e OMP;
 o filtro da nominata por edição aparece só no OJS (editora não tem edições). Exige a 3.5.0.2 ou
@@ -209,7 +212,7 @@ de cada avaliador são os mesmos para todos.
   e-mail, usuário, afiliação, país, interesse, ORCID ou número de submissão (`#123`). Tudo fica no
   endereço da página: o diretório filtrado pode ser compartilhado como link.
 - **Tabela** — 50 por página, ordenável, com as colunas que cada editor escolhe (guardadas no
-  navegador): nome e e-mail, afiliação, país, ORCID (com marca de autenticado), usuário, interesses,
+  navegador): nome e e-mail, afiliação, país, ORCID (com marca de autenticado), Currículo Lattes, usuário, interesses,
   situação, avaliações em andamento com link para as submissões, atrasadas, concluídas, últimos 12
   meses, convites, barras de aceite e de prazo, média de dias, última conclusão (em destaque depois
   de 24 meses), os números que o OJS mostra na escolha do avaliador, nota e última designação. Dados
@@ -220,6 +223,9 @@ de cada avaliador são os mesmos para todos.
 - **Nominata** — período de conclusão das avaliações e, no OJS, edição: quadros com avaliadores,
   avaliações, submissões e países; a tabela; a exportação; e **a lista pronta para publicar**, um
   avaliador por linha em ordem alfabética com afiliação e país, copiada com um clique.
+- **Currículo Lattes** (desde a 5.1.0.0) — coluna na tabela, na nominata e nas duas exportações, lida
+  da URL do perfil de cada pessoa (`lattes.cnpq.br` ou o endereço de busca do CNPq; qualquer outro
+  endereço fica de fora). Só aparece quando algum avaliador tem Lattes.
 
 ![A nominata: período e edição, totais e os avaliadores que concluíram avaliações](docs/roster-pt_BR.png)
 

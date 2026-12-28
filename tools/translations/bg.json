@@ -23,6 +23,7 @@
   "group.never.description": "Все още няма завършена рецензия за списанието.",
   "group.withoutOrcid": "Без ORCID",
   "group.withoutOrcid.description": "Няма ORCID iD в профила.",
+  "column.lattes": "Lattes",
   "column.situation": "Състояние",
   "column.active": "Текущи",
   "column.active.description": "Текущи рецензии за списанието (поискани и все още незавършени, неотказани и неотменени), с техните изпратени материали.",

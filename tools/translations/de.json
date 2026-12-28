@@ -23,6 +23,7 @@
   "group.never.description": "Noch kein Gutachten für die Zeitschrift abgeschlossen.",
   "group.withoutOrcid": "Ohne ORCID",
   "group.withoutOrcid.description": "Keine ORCID-iD im Profil.",
+  "column.lattes": "Lattes",
   "column.situation": "Situation",
   "column.active": "Laufend",
   "column.active.description": "Laufende Begutachtungen für die Zeitschrift (angefragt und noch nicht abgeschlossen, abgelehnt oder storniert), mit ihren Einreichungen.",

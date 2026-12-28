@@ -23,6 +23,7 @@
   "group.never.description": "Пока нет ни одной завершённой рецензии для журнала.",
   "group.withoutOrcid": "Без ORCID",
   "group.withoutOrcid.description": "В профиле нет ORCID iD.",
+  "column.lattes": "Lattes",
   "column.situation": "Состояние",
   "column.active": "В работе",
   "column.active.description": "Рецензии в работе для журнала (запрошенные и ещё не завершённые, не отклонённые и не отменённые), с их материалами.",

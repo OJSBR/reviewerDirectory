@@ -197,6 +197,10 @@ msgid "plugins.generic.reviewerDirectory.group.withoutOrcid.description"
 msgstr "Нема ORCID iD во профилот."
 
 #, fuzzy
+msgid "plugins.generic.reviewerDirectory.column.lattes"
+msgstr "Lattes"
+
+#, fuzzy
 msgid "plugins.generic.reviewerDirectory.column.situation"
 msgstr "Состојба"
 

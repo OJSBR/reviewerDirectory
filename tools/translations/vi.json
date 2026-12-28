@@ -23,6 +23,7 @@
   "group.never.description": "Chưa hoàn tất phản biện nào cho tạp chí.",
   "group.withoutOrcid": "Không có ORCID",
   "group.withoutOrcid.description": "Hồ sơ không có ORCID iD.",
+  "column.lattes": "Lattes",
   "column.situation": "Tình trạng",
   "column.active": "Đang thực hiện",
   "column.active.description": "Các phản biện đang thực hiện cho tạp chí (đã yêu cầu và chưa hoàn tất, chưa bị từ chối hoặc hủy), kèm bài nộp tương ứng.",

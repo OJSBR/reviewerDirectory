@@ -23,6 +23,7 @@
   "group.never.description": "Jurnal üçün hələ heç bir dəyərləndirmə tamamlanmayıb.",
   "group.withoutOrcid": "ORCID-siz",
   "group.withoutOrcid.description": "Profildə ORCID iD yoxdur.",
+  "column.lattes": "Lattes",
   "column.situation": "Vəziyyət",
   "column.active": "Davam edən",
   "column.active.description": "Jurnalda davam edən dəyərləndirmələr (tələb olunmuş və hələ tamamlanmamış, rədd və ya ləğv edilməmiş), məqalələri ilə birlikdə.",

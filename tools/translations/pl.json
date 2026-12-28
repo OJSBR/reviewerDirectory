@@ -23,6 +23,7 @@
   "group.never.description": "Brak ukończonych recenzji dla czasopisma.",
   "group.withoutOrcid": "Bez ORCID",
   "group.withoutOrcid.description": "Brak ORCID iD w profilu.",
+  "column.lattes": "Lattes",
   "column.situation": "Sytuacja",
   "column.active": "W toku",
   "column.active.description": "Recenzje w toku w czasopiśmie (zlecone i jeszcze nieukończone, nieodrzucone ani nieanulowane), wraz z ich zgłoszeniami.",

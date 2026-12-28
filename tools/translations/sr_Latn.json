@@ -23,6 +23,7 @@
   "group.never.description": "Još nijedna recenzija za časopis nije završena.",
   "group.withoutOrcid": "Bez ORCID-a",
   "group.withoutOrcid.description": "Nema ORCID iD u profilu.",
+  "column.lattes": "Lattes",
   "column.situation": "Stanje",
   "column.active": "U toku",
   "column.active.description": "Recenzije u toku za časopis (zatražene, a još nisu završene, odbijene ni otkazane), sa njihovim prilozima.",

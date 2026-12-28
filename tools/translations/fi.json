@@ -23,6 +23,7 @@
   "group.never.description": "Ei vielä yhtään valmistunutta arviota lehdelle.",
   "group.withoutOrcid": "Ilman ORCIDia",
   "group.withoutOrcid.description": "Profiilissa ei ole ORCID iD:tä.",
+  "column.lattes": "Lattes",
   "column.situation": "Tilanne",
   "column.active": "Kesken",
   "column.active.description": "Lehden keskeneräiset arvioinnit (pyydetyt, joita ei ole vielä valmistettu, hylätty tai peruttu) käsikirjoituksineen.",

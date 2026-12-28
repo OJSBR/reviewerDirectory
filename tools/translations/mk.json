@@ -23,6 +23,7 @@
   "group.never.description": "Досега нема завршена рецензија за списанието.",
   "group.withoutOrcid": "Без ORCID",
   "group.withoutOrcid.description": "Нема ORCID iD во профилот.",
+  "column.lattes": "Lattes",
   "column.situation": "Состојба",
   "column.active": "Во тек",
   "column.active.description": "Рецензии во тек во списанието (побарани, а сè уште не завршени, одбиени или откажани), со нивните поднесоци.",

@@ -23,6 +23,7 @@
   "group.never.description": "Encara cap revisió completada per a la revista.",
   "group.withoutOrcid": "Sense ORCID",
   "group.withoutOrcid.description": "Sense ORCID iD al perfil.",
+  "column.lattes": "Lattes",
   "column.situation": "Situació",
   "column.active": "En curs",
   "column.active.description": "Revisions en curs a la revista (sol·licitades i encara no completades, rebutjades ni cancel·lades), amb les seves trameses.",

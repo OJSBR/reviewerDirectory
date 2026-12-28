@@ -56,7 +56,7 @@ class Roster
     /**
      * The roster: reviewers who completed reviews in the period and/or issue.
      *
-     * @return array{rows:array,reviewers:int,reviews:int,submissions:int,countries:int,issueLabel:string}
+     * @return array{rows:array,reviewers:int,reviews:int,submissions:int,countries:int,issueLabel:string,hasLattes:bool}
      */
     public function get(string $dateFrom, string $dateTo, int $issueId): array
     {
@@ -90,6 +90,7 @@ class Roster
             }
             $country = (string) $user->getCountry();
             $orcid = (string) $user->getOrcid();
+            $lattesId = Lattes::idOf($user->getUrl());
             $rows[] = [
                 'id' => $reviewerId,
                 'name' => $user->getFullName(),
@@ -98,6 +99,8 @@ class Roster
                 'countryName' => $country !== '' ? (string) ($countries->getByAlpha2($country)?->getLocalName() ?? $country) : '',
                 'orcid' => $orcid,
                 'orcidId' => preg_replace('#^https?://(sandbox\.)?orcid\.org/#', '', $orcid),
+                'lattes' => Lattes::urlOf($lattesId),
+                'lattesId' => $lattesId,
                 'email' => (string) $user->getEmail(),
                 'count' => $data['count'],
                 // Who reviewed which submission only where the core shows it to this user.
@@ -120,6 +123,7 @@ class Roster
             'submissions' => count($submissions),
             'countries' => count(array_unique(array_filter(array_column($rows, 'country')))),
             'issueLabel' => $issueLabel,
+            'hasLattes' => Lattes::isUsedBy($rows),
         ];
     }
 

@@ -23,6 +23,7 @@
   "group.never.description": "Ամսագրի համար դեռ ավարտված գրախոսություն չկա։",
   "group.withoutOrcid": "Առանց ORCID-ի",
   "group.withoutOrcid.description": "Պրոֆիլում ORCID iD չկա։",
+  "column.lattes": "Lattes",
   "column.situation": "Վիճակ",
   "column.active": "Ընթացքում",
   "column.active.description": "Ամսագրում ընթացիկ գրախոսություններ (հայցված և դեռ չավարտված, չմերժված ու չչեղարկված)՝ իրենց ներկայացումներով։",

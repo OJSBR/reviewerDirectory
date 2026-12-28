@@ -23,6 +23,7 @@
   "group.never.description": "ჟურნალისთვის დასრულებული რეცენზია ჯერ არ არის.",
   "group.withoutOrcid": "ORCID-ის გარეშე",
   "group.withoutOrcid.description": "პროფილში ORCID iD არ არის.",
+  "column.lattes": "Lattes",
   "column.situation": "მდგომარეობა",
   "column.active": "მიმდინარე",
   "column.active.description": "ჟურნალში მიმდინარე რეცენზიები (მოთხოვნილი და ჯერ არც დასრულებული, არც უარყოფილი და არც გაუქმებული) შესაბამისი შენატანებით.",

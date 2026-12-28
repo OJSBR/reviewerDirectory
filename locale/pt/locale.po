@@ -151,6 +151,9 @@ msgstr "Sem ORCID"
 msgid "plugins.generic.reviewerDirectory.group.withoutOrcid.description"
 msgstr "Sem ORCID iD no perfil."
 
+msgid "plugins.generic.reviewerDirectory.column.lattes"
+msgstr "Lattes"
+
 msgid "plugins.generic.reviewerDirectory.column.situation"
 msgstr "Situação"
 

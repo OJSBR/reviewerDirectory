@@ -23,6 +23,7 @@
   "group.never.description": "Ningunha revisión completada para a revista ata agora.",
   "group.withoutOrcid": "Sen ORCID",
   "group.withoutOrcid.description": "Sen ORCID iD no perfil.",
+  "column.lattes": "Lattes",
   "column.situation": "Situación",
   "column.active": "En curso",
   "column.active.description": "Revisións en curso na revista (solicitadas e aínda non completadas, rexeitadas nin canceladas), cos seus envíos.",

@@ -607,6 +607,7 @@
 '                <template v-else-if="column.id === \'affiliation\'">{{ r.affiliation }}</template>' +
 '                <template v-else-if="column.id === \'country\'">{{ r.countryName }}</template>' +
 '                <template v-else-if="column.id === \'orcid\'"><a v-if="r.orcid" :href="r.orcid" target="_blank" rel="noopener noreferrer" class="ojsbrRd__nowrap"><span v-if="r.orcidVerified" class="ojsbrRd__verified" :title="t.orcidVerified">✓ </span>{{ r.orcidId }}</a></template>' +
+'                <template v-else-if="column.id === \'lattes\'"><a v-if="r.lattes" :href="r.lattes" target="_blank" rel="noopener noreferrer" class="ojsbrRd__nowrap">{{ r.lattesId }}</a></template>' +
 '                <template v-else-if="column.id === \'email\'"><a :href="\'mailto:\' + r.email">{{ r.email }}</a></template>' +
 '                <template v-else-if="column.id === \'username\'">{{ r.username }}</template>' +
 '                <template v-else-if="column.id === \'interests\'"><ul class="ojsbrRd__tags"><li v-for="(name, i) in r.interests.slice(0, 8)" :key="i">{{ name }}</li><li v-if="r.interests.length > 8" class="ojsbrRd__muted">+{{ r.interests.length - 8 }}</li></ul></template>' +
@@ -658,7 +659,7 @@
 '        <div class="ojsbrRd__tableWrap" :class="{\'is-loading\': rosterLoading}">' +
 '          <PkpTable :aria-label="t.tabRoster">' +
 '            <PkpTableHeader>' +
-'              <PkpTableColumn>{{ t.name }}</PkpTableColumn><PkpTableColumn>{{ t.affiliation }}</PkpTableColumn><PkpTableColumn>{{ t.country }}</PkpTableColumn><PkpTableColumn>{{ t.orcid }}</PkpTableColumn><PkpTableColumn>{{ t.email }}</PkpTableColumn>' +
+'              <PkpTableColumn>{{ t.name }}</PkpTableColumn><PkpTableColumn>{{ t.affiliation }}</PkpTableColumn><PkpTableColumn>{{ t.country }}</PkpTableColumn><PkpTableColumn>{{ t.orcid }}</PkpTableColumn><PkpTableColumn v-if="roster.hasLattes">{{ t.lattes }}</PkpTableColumn><PkpTableColumn>{{ t.email }}</PkpTableColumn>' +
 '              <PkpTableColumn>{{ t[\'roster.reviews\'] }}</PkpTableColumn><PkpTableColumn>{{ t[\'roster.submissions\'] }}</PkpTableColumn><PkpTableColumn>{{ t[\'roster.firstDate\'] }}</PkpTableColumn><PkpTableColumn>{{ t[\'roster.lastDate\'] }}</PkpTableColumn>' +
 '            </PkpTableHeader>' +
 '            <PkpTableBody :empty-text="t[\'roster.empty\']">' +
@@ -667,6 +668,7 @@
 '                <PkpTableCell>{{ r.affiliation }}</PkpTableCell>' +
 '                <PkpTableCell>{{ r.countryName }}</PkpTableCell>' +
 '                <PkpTableCell><a v-if="r.orcid" :href="r.orcid" target="_blank" rel="noopener noreferrer" class="ojsbrRd__nowrap">{{ r.orcidId }}</a></PkpTableCell>' +
+'                <PkpTableCell v-if="roster.hasLattes"><a v-if="r.lattes" :href="r.lattes" target="_blank" rel="noopener noreferrer" class="ojsbrRd__nowrap">{{ r.lattesId }}</a></PkpTableCell>' +
 '                <PkpTableCell><a :href="\'mailto:\' + r.email">{{ r.email }}</a></PkpTableCell>' +
 '                <PkpTableCell><strong>{{ r.count }}</strong></PkpTableCell>' +
 '                <PkpTableCell>{{ r.submissions.map(function (id) { return \'#\' + id; }).join(\', \') }}</PkpTableCell>' +

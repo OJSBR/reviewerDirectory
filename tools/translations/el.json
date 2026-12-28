@@ -23,6 +23,7 @@
   "group.never.description": "Καμία ολοκληρωμένη αξιολόγηση για το περιοδικό μέχρι σήμερα.",
   "group.withoutOrcid": "Χωρίς ORCID",
   "group.withoutOrcid.description": "Δεν υπάρχει ORCID iD στο προφίλ.",
+  "column.lattes": "Lattes",
   "column.situation": "Κατάσταση",
   "column.active": "Σε εξέλιξη",
   "column.active.description": "Αξιολογήσεις σε εξέλιξη για το περιοδικό (που ζητήθηκαν και δεν έχουν ακόμη ολοκληρωθεί, απορριφθεί ή ακυρωθεί), με τις υποβολές τους.",

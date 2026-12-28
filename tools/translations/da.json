@@ -23,6 +23,7 @@
   "group.never.description": "Endnu ingen afsluttet bedømmelse for tidsskriftet.",
   "group.withoutOrcid": "Uden ORCID",
   "group.withoutOrcid.description": "Intet ORCID iD i profilen.",
+  "column.lattes": "Lattes",
   "column.situation": "Situation",
   "column.active": "I gang",
   "column.active.description": "Igangværende bedømmelser for tidsskriftet (anmodet og endnu ikke afsluttet, afslået eller annulleret) med deres indsendelser.",

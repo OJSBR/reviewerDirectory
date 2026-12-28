@@ -23,6 +23,7 @@
   "group.never.description": "Oraindik ez dute ebaluaziorik osatu aldizkariarentzat.",
   "group.withoutOrcid": "ORCID gabe",
   "group.withoutOrcid.description": "Profilean ez dago ORCID iD-rik.",
+  "column.lattes": "Lattes",
   "column.situation": "Egoera",
   "column.active": "Abian",
   "column.active.description": "Aldizkarian abian dauden ebaluazioak (eskatuak eta oraindik osatu, baztertu edo ezeztatu gabeak), haien bidalketekin.",

@@ -23,6 +23,7 @@
   "group.never.description": "Ingen fullført vurdering for tidsskriftet ennå.",
   "group.withoutOrcid": "Uten ORCID",
   "group.withoutOrcid.description": "Ingen ORCID iD i profilen.",
+  "column.lattes": "Lattes",
   "column.situation": "Situasjon",
   "column.active": "Pågående",
   "column.active.description": "Pågående vurderinger for tidsskriftet (forespurt og ennå ikke fullført, avslått eller avbrutt), med tilhørende innleveringer.",

@@ -23,6 +23,7 @@
   "group.never.description": "Zatím žádná dokončená recenze pro časopis.",
   "group.withoutOrcid": "Bez ORCID",
   "group.withoutOrcid.description": "V profilu chybí ORCID iD.",
+  "column.lattes": "Lattes",
   "column.situation": "Situace",
   "column.active": "Probíhající",
   "column.active.description": "Probíhající recenze pro časopis (vyžádané a dosud nedokončené, neodmítnuté ani nezrušené) s jejich příspěvky.",

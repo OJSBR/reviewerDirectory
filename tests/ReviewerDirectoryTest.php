@@ -78,7 +78,7 @@ class ReviewerDirectoryTest extends PKPTestCase
             }
         }
         // Personal data is hidden until the editor shows it.
-        foreach (['email', 'username', 'orcid'] as $id) {
+        foreach (['email', 'username', 'orcid', 'lattes'] as $id) {
             $this->assertFalse(ReviewerDirectoryHandler::COLUMNS[$id]['visible'], "{$id} is shown by default.");
         }
     }

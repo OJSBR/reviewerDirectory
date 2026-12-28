@@ -101,6 +101,7 @@ class ReviewerStats
                 $interests[$id] ?? []
             ))));
             $orcid = (string) $user->getOrcid();
+            $lattesId = Lattes::idOf($user->getUrl());
             $completed = (int) ($stats['completed'] ?? 0);
             $responded = (int) ($stats['accepted'] ?? 0) + (int) ($stats['declined'] ?? 0);
             $activeSubmissions = $active[$id] ?? [];
@@ -119,6 +120,8 @@ class ReviewerStats
                 'orcid' => $orcid,
                 'orcidId' => preg_replace('#^https?://(sandbox\.)?orcid\.org/#', '', $orcid),
                 'orcidVerified' => $orcid !== '' && (bool) $user->hasVerifiedOrcid(),
+                'lattes' => Lattes::urlOf($lattesId),
+                'lattesId' => $lattesId,
                 'interests' => $names,
                 // As OJS shows them when an editor chooses a reviewer.
                 'ojsCompleted' => (int) $row->complete_count,
