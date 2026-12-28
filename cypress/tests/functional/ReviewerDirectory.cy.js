@@ -124,7 +124,10 @@ describe('Reviewer Directory plugin', function() {
 		cy.get('.ojsbrRd__tile', {timeout: 60000}).should('have.length.greaterThan', 1);
 	};
 
-	const tileCount = (group) => cy.get('[data-group="' + group + '"] .ojsbrRd__tileCount').invoke('text').then(Number);
+	// The tile has no number until the page has drawn the answer.
+	const tileCount = (group) => cy.get('[data-group="' + group + '"] .ojsbrRd__tileCount', {timeout: 30000})
+		.should(($count) => expect($count.text().trim()).to.match(/^\d+$/))
+		.invoke('text').then(Number);
 
 	// The first requests to a new server of the CI build its caches and may run its scheduled
 	// tasks, which keeps it busy for more than a minute: wait for that once, before the tests.
